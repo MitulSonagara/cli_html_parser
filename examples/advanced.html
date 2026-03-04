@@ -1,0 +1,123 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Markdown Preview</title>
+    <style>
+      body {
+        font-family:
+          system-ui,
+          -apple-system,
+          sans-serif;
+        line-height: 1.6;
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 2rem;
+        color: #333;
+      }
+      h1,
+      h2,
+      h3 {
+        color: #111;
+        border-bottom: 1px solid #eee;
+        padding-bottom: 0.3em;
+      }
+      pre {
+        background: #f6f8fa;
+        padding: 1rem;
+        border-radius: 4px;
+        overflow-x: auto;
+      }
+      code {
+        background: #f6f8fa;
+        padding: 0.2em 0.4em;
+        border-radius: 3px;
+        font-family: monospace;
+      }
+      blockquote {
+        border-left: 4px solid #dfe2e5;
+        margin: 0;
+        padding-left: 1rem;
+        color: #6a737d;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        margin-bottom: 1rem;
+      }
+      th,
+      td {
+        border: 1px solid #dfe2e5;
+        padding: 6px 13px;
+      }
+      th {
+        background: #f6f8fa;
+      }
+      img {
+        max-width: 100%;
+        border-radius: 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Advanced Markdown Example</h1>
+    <p>
+      This file demonstrates the extended Markdown features supported by
+      <code>cli_html_parser</code>.
+    </p>
+    <h2>Task Lists</h2>
+    <p>Here is a list of things to do:</p>
+    <ul>
+      <li>
+        <input disabled="" type="checkbox" checked="" /> Write a Rust CLI parser
+      </li>
+      <li>
+        <input disabled="" type="checkbox" checked="" /> Add Markdown to HTML
+        conversion
+      </li>
+      <li>
+        <input disabled="" type="checkbox" checked="" /> Enable Markdown
+        extensions
+      </li>
+      <li>
+        <input disabled="" type="checkbox" /> Add CSS styling options to the
+        HTML output
+      </li>
+      <li><input disabled="" type="checkbox" /> Write integration tests</li>
+    </ul>
+    <h2>Tables</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Supported Feature</th>
+          <th>Enabled?</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Tables</td>
+          <td>Yes</td>
+        </tr>
+        <tr>
+          <td>Footnotes</td>
+          <td>Yes</td>
+        </tr>
+        <tr>
+          <td>Strikethrough</td>
+          <td>Yes</td>
+        </tr>
+        <tr>
+          <td>Tasklists</td>
+          <td>Yes</td>
+        </tr>
+      </tbody>
+    </table>
+    <h2>Strikethrough &amp; Smart Punctuation</h2>
+    <p>
+      You can <del>remove mistakes</del> using strikethrough. Also, smart
+      punctuation converts plain quotes into “smart quotes” and automatically
+      handles en-dashes – like this!
+    </p>
+  </body>
+</html>
